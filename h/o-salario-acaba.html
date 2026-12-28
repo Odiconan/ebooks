@@ -92,7 +92,7 @@ footer{padding:28px 20px 110px;font-size:14px;text-align:center;color:#555}
 <div class="fixo"><span class="por">R$ 39,90</span><a class="b comprar" href="https://pay.hotmart.com/U109247028P">Comprar</a></div>
 <script>
 // Oferta por tempo limitado (somente onde houver link de oferta).
-var OFERTA="",FIM=new Date("2027-01-27T23:59:00-03:00");
+var OFERTA="https://pay.hotmart.com/U109247028P?off=gs2s6ftr",FIM=new Date("2027-01-27T23:59:00-03:00");
 if(OFERTA && new Date()<FIM){
  document.querySelectorAll(".comprar").forEach(function(a){a.href=OFERTA});
  document.querySelectorAll(".por").forEach(function(e){e.textContent="R$ 19,90"});
