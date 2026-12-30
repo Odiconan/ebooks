@@ -28,6 +28,12 @@ gtag('js', new Date());
 gtag('config', 'AW-16916362864');
 gtag('event', 'conversion', {'send_to': 'AW-16916362864/R-sgCMrZydgdEPDsrII_'});
 </script>
+<!-- Pixel do Meta -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1142276186276885');
+fbq('track', 'PageView');
+</script>
 </head><body>
 <header><div class="w">
 <div class="barra"><a href="./../">&#8592; Loja do autor</a></div>
@@ -65,6 +71,14 @@ document.querySelectorAll('a[href^="https://pay.hotmart.com/"]').forEach(functio
   a.addEventListener('click', function () {
     gtag('event', 'conversion', {'send_to': 'AW-16916362864/2HIcCNDZydgdEPDsrII_'});
   });
+});
+</script>
+<script>
+document.querySelectorAll('a[href^="https://pay.hotmart.com/"]').forEach(function (a) {
+  var origem = new URLSearchParams(location.search), destino = new URL(a.href);
+  if (origem.get('fbclid')) destino.searchParams.set('fbclid', origem.get('fbclid'));
+  a.href = destino.toString();
+  a.addEventListener('click', function () { fbq('track', 'InitiateCheckout', {value: 47, currency: 'BRL'}); });
 });
 </script>
 </body></html>
