@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O Manual Definitivo de Excel: 515 funções explicadas com telas</title>
+<meta name="description" content="Guia de consulta de Excel em português: 515 funções, do básico ao avançado, com sintaxe, exemplo e tela. Receitas prontas, erros e atalhos. E-book e impresso.">
+<link rel="canonical" href="https://odiconan.github.io/ebooks/manual-excel.html">
+<meta property="og:type" content="book">
+<meta property="og:title" content="O Manual Definitivo de Excel">
+<meta property="og:description" content="Achou a função, copiou, resolveu. 515 funções explicadas com telas do Excel.">
+<meta property="og:image" content="https://odiconan.github.io/ebooks/midia/manual-excel-capa.jpg">
+<style>
+:root{--verde:#14532d;--folha:#217346;--ouro:#b8912f;--claro:#eef5f0;--creme:#fbf9f2;--tinta:#1d2b23}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--tinta);background:var(--creme);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Constantia,Georgia,serif;color:var(--verde);line-height:1.18;margin:0 0 .5em}
+h2{font-size:clamp(27px,4vw,38px);text-align:center}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 22px;max-width:1040px;margin:0 auto;font-size:14px}
+.mais{border:2px solid var(--verde);border-radius:30px;padding:7px 16px;color:var(--verde);text-decoration:none;font-weight:600}
+.hero{background:linear-gradient(180deg,#e2efe6,var(--creme));padding-bottom:50px}
+.hero .w{display:grid;grid-template-columns:1.2fr .8fr;gap:46px;align-items:center;padding-top:20px}
+h1{font-size:clamp(34px,5.6vw,56px)}
+h1 em{display:block;font-style:normal;font-size:1.9em;line-height:1;letter-spacing:.01em}
+.sub{font-size:21px}
+.capa{width:100%;height:auto;max-width:340px;justify-self:center;border-radius:8px;box-shadow:0 26px 54px rgba(20,83,45,.28)}
+.bts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.bt{display:inline-block;padding:15px 24px;border-radius:40px;text-decoration:none;font-weight:700;text-align:center}
+.bt.a{background:var(--folha);color:#fff;box-shadow:0 8px 20px rgba(33,115,70,.35)}
+.bt.b{background:#fff;color:var(--verde);border:2px solid var(--verde)}
+.nota{font-size:14px;opacity:.8;margin-top:10px}
+.numeros{background:var(--verde);color:#fff;padding:24px 0}
+.numeros .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));text-align:center;gap:14px}
+.numeros b{display:block;font:700 38px Constantia,Georgia,serif;color:#e9cd79}
+section{padding:56px 0}
+.lead{max-width:700px;margin:0 auto 30px;text-align:center}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.c{background:#fff;border-radius:16px;padding:22px;box-shadow:0 6px 20px rgba(20,83,45,.08)}
+.c h3{font-size:20px}
+.tela{display:block;width:100%;max-width:820px;height:auto;margin:0 auto;border:1px solid var(--folha);border-radius:10px;box-shadow:0 14px 34px rgba(20,83,45,.14)}
+.pags{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.pags img{width:100%;height:auto;background:#fff;border-radius:6px;box-shadow:0 10px 28px rgba(0,0,0,.14)}
+#busca{display:block;width:100%;max-width:520px;margin:0 auto 14px;padding:15px 20px;font-size:18px;border:2px solid var(--folha);border-radius:40px;font-family:Consolas,monospace}
+#achou{text-align:center;font-weight:600;color:var(--verde);min-height:1.6em}
+#funcoes{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-height:260px;overflow:auto;padding:12px;background:#fff;border-radius:14px}
+#funcoes span{font:13px Consolas,monospace;background:var(--claro);border-radius:6px;padding:3px 8px}
+.lista{max-width:700px;margin:0 auto;padding:0;list-style:none}
+.lista li{padding:11px 0 11px 34px;position:relative;border-bottom:1px solid #dfe6df}
+.lista li:before{content:'\2713';position:absolute;left:4px;color:var(--folha);font-weight:700}
+.preco{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:720px;margin:0 auto;text-align:center}
+.preco .v{font:700 40px Constantia,Georgia,serif;color:var(--verde)}
+.preco .bt{display:block;margin-top:12px}
+details{background:#fff;border-radius:12px;padding:14px 20px;margin:0 auto 10px;max-width:740px}
+summary{cursor:pointer;font-weight:600;color:var(--verde)}
+footer{text-align:center;padding:34px 22px 90px;font-size:14px}
+footer a{color:var(--verde)}
+.fixo{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);box-shadow:0 -4px 16px rgba(0,0,0,.1);padding:10px;text-align:center;display:none}
+.fixo .bt{padding:11px 22px}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr;text-align:center;gap:24px}.hero .capa{order:-1;max-width:230px}.bts{justify-content:center}.fixo{display:block}}
+</style>
+</head>
+<body>
+<div class="hero">
+<div class="topo"><span>Odilon dos Reis Silva</span><a class="mais" href="https://odiconan.github.io/ebooks/">Mais produtos desse criador</a></div>
+<div class="w">
+  <div>
+    <h1>O Manual<br>Definitivo de <em>EXCEL</em></h1>
+    <p class="sub">Achou a função, copiou a fórmula, resolveu. Todas as respostas de fórmulas em um só lugar, do básico ao avançado, em português.</p>
+    <div class="bts"><a class="bt a" href="https://pay.hotmart.com/S109343337J">Comprar e-book · R$ 39,90</a><a class="bt b" href="https://clubedeautores.com.br/livro/o-manual-definitivo-de-excel">Livro impresso · R$ 84,90</a></div>
+    <p class="nota">Nomes das funções como aparecem no Excel em português do Brasil.</p>
+  </div>
+  <img class="capa" src="../midia/manual-excel-capa.jpg" alt="Capa do livro O Manual Definitivo de Excel" width="600" height="900">
+</div>
+</div>
+
+<div class="numeros"><div class="w">
+  <div><b>515</b>funções explicadas</div>
+  <div><b>500+</b>telas do Excel</div>
+  <div><b>295</b>páginas de consulta</div>
+  <div><b>A a Z</b>índice com a página</div>
+</div></div>
+
+<section><div class="w">
+  <h2>Você já passou por isso?</h2>
+  <ul class="lista">
+    <li>Sabe o que precisa calcular, mas não lembra o nome da função.</li>
+    <li>Copiou uma fórmula da internet e ela só devolveu #NOME? ou #VALOR!.</li>
+    <li>O PROCV não acha o que está na sua cara.</li>
+    <li>Perde meia hora procurando vídeo para uma dúvida de um minuto.</li>
+  </ul>
+</div></section>
+
+<section style="background:var(--claro)"><div class="w">
+  <h2>Você vê a fórmula funcionando</h2>
+  <p class="lead">Cada exemplo mostra os dados, a barra de fórmulas e o resultado na célula, como na sua tela.</p>
+  <img class="tela" src="../midia/manual-excel-tela.png" alt="Excel com a fórmula SOMA na barra de fórmulas" loading="lazy">
+</div></section>
+
+<section><div class="w">
+  <h2>Olhe por dentro</h2>
+  <p class="lead">Nas funções do dia a dia, uma página para cada uma: sintaxe, argumentos, exemplo, variações, dica e o erro mais comum.</p>
+  <div class="pags">
+    <img src="../midia/manual-excel-pag25.jpg" alt="Página do livro sobre a função SOMASE" width="720" height="1035" loading="lazy">
+    <img src="../midia/manual-excel-pag17.jpg" alt="Página do livro sobre os erros do Excel" width="720" height="1035" loading="lazy">
+    <img src="../midia/manual-excel-pag13.jpg" alt="Página do livro sobre referências relativas e absolutas" width="720" height="1035" loading="lazy">
+    <img src="../midia/manual-excel-pag288.jpg" alt="Página do livro com receitas prontas" width="720" height="1035" loading="lazy">
+  </div>
+</div></section>
+
+<section style="background:var(--claro)"><div class="w">
+  <h2>A função que você procura está aqui?</h2>
+  <p class="lead">Digite o começo do nome e confira.</p>
+  <input id="busca" type="search" placeholder="Ex.: PROCV, SOMASES, DATADIF" aria-label="Procurar função">
+  <p id="achou" aria-live="polite"></p>
+  <div id="funcoes"><span>ABS</span><span>ACOS</span><span>ACOSH</span><span>ACOT</span><span>ACOTH</span><span>AGORA</span><span>AGREGAR</span><span>AGRUPARPOR</span><span>ALEATÓRIO</span><span>ALEATÓRIOENTRE</span><span>AMORDEGRC</span><span>AMORLINC</span><span>ANO</span><span>APARARINTERVALO</span><span>ARÁBICO</span><span>ÁREAS</span><span>ARRED</span><span>ARREDMULTB</span><span>ARREDMULTB.MAT</span><span>ARREDMULTB.PRECISO</span><span>ARREDONDAR.PARA.BAIXO</span><span>ARREDONDAR.PARA.CIMA</span><span>ARRUMAR</span><span>ASC</span><span>ASEN</span><span>ASENH</span><span>ATAN</span><span>ATAN2</span><span>ATANH</span><span>BAHTTEXT</span><span>BASE</span><span>BD</span><span>BDCONTAR</span><span>BDCONTARA</span><span>BDD</span><span>BDDESVPA</span><span>BDEST</span><span>BDEXTRAIR</span><span>BDMÁX</span><span>BDMÉDIA</span><span>BDMÍN</span><span>BDMULTIPL</span><span>BDSOMA</span><span>BDV</span><span>BDVAREST</span><span>BDVARP</span><span>BESSELI</span><span>BESSELJ</span><span>BESSELK</span><span>BESSELY</span><span>BETA.ACUM.INV</span><span>BINADEC</span><span>BINAHEX</span><span>BINAOCT</span><span>BITAND</span><span>BITOR</span><span>BITXOR</span><span>BYCOL</span><span>BYROW</span><span>CARACT</span><span>CARACTUNICODE</span><span>CÉL</span><span>CHAMAR</span><span>CLASSIFICAR</span><span>CLASSIFICARPOR</span><span>CODIFURL</span><span>CÓDIGO</span><span>COL</span><span>COLS</span><span>COMBIN</span><span>COMBINA</span><span>COMPLEXO</span><span>CONCAT</span><span>CONCATENAR</span><span>CONJUNTOCUBO</span><span>CONT.NÚM</span><span>CONT.SE</span><span>CONT.SES</span><span>CONT.VALORES</span><span>CONTAGEMCONJUNTOCUBO</span><span>CONTAR.VAZIO</span><span>CONVERTER</span><span>CORREL</span><span>CORRESP</span><span>CORRESPX</span><span>COS</span><span>COSEC</span><span>COSECH</span><span>COSH</span><span>COT</span><span>COTH</span><span>COVAR</span><span>COVARIAÇÃO.P</span><span>COVARIAÇÃO.S</span><span>CRESCIMENTO</span><span>CRIT.BINOM</span><span>CUPDATAANT</span><span>CUPDATAPRÓX</span><span>CUPDIAS</span><span>CUPDIASINLIQ</span><span>CUPDIASPRÓX</span><span>CUPNÚM</span><span>CURT</span><span>DATA</span><span>DATA.VALOR</span><span>DATADIF</span><span>DATAM</span><span>DBCS</span><span>DECABIN</span><span>DECAHEX</span><span>DECAOCT</span><span>DECIMAL</span><span>DEF.NÚM.DEC</span><span>DEGRAU</span><span>DELTA</span><span>DESC</span><span>DESCARTAR</span><span>DESLOC</span><span>DESLOCDIRBIT</span><span>DESLOCESQBIT</span><span>DESV.MÉDIO</span><span>DESVPAD</span><span>DESVPAD.A</span><span>DESVPAD.P</span><span>DESVPADA</span><span>DESVPADP</span><span>DESVPADPA</span><span>DESVQ</span><span>DETECTARIDIOMA</span><span>DIA</span><span>DIA.DA.SEMANA</span><span>DIAS</span><span>DIAS360</span><span>DIATRABALHO</span><span>DIATRABALHO.INTL</span><span>DIATRABALHOTOTAL</span><span>DIATRABALHOTOTAL.INTL</span><span>DIREITA</span><span>DIST.BETA</span><span>DIST.BIN.NEG</span><span>DIST.BIN.NEG.N</span><span>DIST.F</span><span>DIST.F.CD</span><span>DIST.GAMA</span><span>DIST.HIPERGEOM</span><span>DIST.HIPERGEOM.N</span><span>DIST.LOGNORMAL</span><span>DIST.LOGNORMAL.N</span><span>DIST.NORM.N</span><span>DIST.NORMP.N</span><span>DIST.POISSON</span><span>DIST.QUI</span><span>DIST.QUIQUA</span><span>DIST.QUIQUA.CD</span><span>DIST.T</span><span>DIST.T.BC</span><span>DIST.T.CD</span><span>DIST.WEIBULL</span><span>DISTBETA</span><span>DISTEXPON</span><span>DISTF</span><span>DISTGAMA</span><span>DISTNORM</span><span>DISTNORMP</span><span>DISTORÇÃO</span><span>DISTORÇÃO.P</span><span>DISTR.BINOM</span><span>DISTR.EXPON</span><span>DISTRBINOM</span><span>DISTT</span><span>DIVIDIRTEXTO</span><span>DPD</span><span>DURAÇÃO</span><span>DURAÇÃOP</span><span>E</span><span>É.NÃO.DISP</span><span>É.NÃO.TEXTO</span><span>ÉCÉL.VAZIA</span><span>ÉERRO</span><span>ÉERROS</span><span>EFETIVA</span><span>ÉFÓRMULA</span><span>ÉIMPAR</span><span>ÉLÓGICO</span><span>EMPILHARH</span><span>EMPILHARV</span><span>ENDEREÇO</span><span>ÉNÚM</span><span>EPADYX</span><span>ÉPAR</span><span>ÉPGTO</span><span>ÉREF</span><span>ESCOLHER</span><span>ESCOLHERCOLS</span><span>ESCOLHERLINS</span><span>ESQUERDA</span><span>ÉTEXTO</span><span>EUROCONVERT</span><span>EXATO</span><span>EXP</span><span>EXPANDIR</span><span>EXT.TEXTO</span><span>FALSO</span><span>FATDUPLO</span><span>FATORIAL</span><span>FILTRO</span><span>FILTROXML</span><span>FIMMÊS</span><span>FISHER</span><span>FISHERINV</span><span>FONÉTICA</span><span>FÓRMULATEXTO</span><span>FRAÇÃOANO</span><span>FREQUÊNCIA</span><span>FUNERRO</span><span>FUNERRO.PRECISO</span><span>FUNERROCOMPL</span><span>FUNERROCOMPL.PRECISO</span><span>GAMA</span><span>GAUSS</span><span>GRAUS</span><span>HEXABIN</span><span>HEXADEC</span><span>HEXAOCT</span><span>HIPERLINK</span><span>HISTÓRICODEAÇÕES</span><span>HOJE</span><span>HORA</span><span>ID.REGISTRO</span><span>IMABS</span><span>IMAGEM</span><span>IMAGINÁRIO</span><span>IMARG</span><span>IMCONJ</span><span>IMCOS</span><span>IMCOSEC</span><span>IMCOSECH</span><span>IMCOSH</span><span>IMCOT</span><span>IMDIV</span><span>IMEXP</span><span>IMLN</span><span>IMLOG10</span><span>IMLOG2</span><span>ÍMPAR</span><span>IMPOT</span><span>IMPROD</span><span>IMRAIZ</span><span>IMREAL</span><span>IMSEC</span><span>IMSECH</span><span>IMSENH</span><span>IMSENO</span><span>IMSOMA</span><span>IMSUBTR</span><span>IMTAN</span><span>INCLINAÇÃO</span><span>ÍNDICE</span><span>INDIRETO</span><span>INFODADOSTABELADINÂMICA</span><span>INFORMAÇÃO</span><span>INT</span><span>INT.CONFIANÇA</span><span>INT.CONFIANÇA.NORM</span><span>INT.CONFIANÇA.T</span><span>INTERCEPÇÃO</span><span>INTERV.DISTR.BINOM</span><span>INV.BETA</span><span>INV.BINOM</span><span>INV.F</span><span>INV.F.CD</span><span>INV.GAMA</span><span>INV.LOGNORMAL</span><span>INV.NORM</span><span>INV.NORM.N</span><span>INV.NORMP</span><span>INV.NORMP.N</span><span>INV.QUI</span><span>INV.QUIQUA</span><span>INV.QUIQUA.CD</span><span>INV.T</span><span>INV.T.BC</span><span>INVF</span><span>INVGAMA</span><span>INVLOG</span><span>INVT</span><span>IPGTO</span><span>ISO.TETO</span><span>ISOMITTED</span><span>JUROSACUM</span><span>JUROSACUMV</span><span>LAMBDA</span><span>LET</span><span>LIN</span><span>LINS</span><span>LN</span><span>LNGAMA</span><span>LNGAMA.PRECISO</span><span>LOCALIZAR</span><span>LOG</span><span>LOG10</span><span>LUCRO</span><span>LUCRODESC</span><span>LUCROPRIMINC</span><span>LUCROÚLTINC</span><span>LUCROVENC</span><span>MAIOR</span><span>MAIÚSCULA</span><span>MAKEARRAY</span><span>MAPA</span><span>MARRED</span><span>MATRIZ.DETERM</span><span>MATRIZ.INVERSO</span><span>MATRIZ.MULT</span><span>MATRIZALEATÓRIA</span><span>MATRIZPARATEXTO</span><span>MÁXIMO</span><span>MÁXIMOA</span><span>MÁXIMOSES</span><span>MDC</span><span>MDURAÇÃO</span><span>MED</span><span>MÉDIA</span><span>MÉDIA.GEOMÉTRICA</span><span>MÉDIA.HARMÔNICA</span><span>MÉDIA.INTERNA</span><span>MÉDIAA</span><span>MÉDIASE</span><span>MÉDIASES</span><span>MEMBROCLASSIFICADOCUBO</span><span>MEMBROCUBO</span><span>MEMBROKPICUBO</span><span>MENOR</span><span>MÊS</span><span>MÍNIMO</span><span>MÍNIMOA</span><span>MÍNIMOSES</span><span>MINÚSCULA</span><span>MINUTO</span><span>MMC</span><span>MOD</span><span>MODO</span><span>MODO.MULT</span><span>MODO.ÚNICO</span><span>MOEDA</span><span>MOEDADEC</span><span>MOEDAFRA</span><span>MTIR</span><span>MUDAR</span><span>MULT</span><span>MULTINOMIAL</span><span>MUNIT</span><span>N</span><span>NÃO</span><span>NÃO.DISP</span><span>NOMINAL</span><span>NPER</span><span>NÚM.CARACT</span><span>NÚMSEMANA</span><span>NÚMSEMANAISO</span><span>OCTABIN</span><span>OCTADEC</span><span>OCTAHEX</span><span>ORDEM</span><span>ORDEM.EQ</span><span>ORDEM.MÉD</span><span>ORDEM.PORCENTUAL</span><span>ORDEM.PORCENTUAL.EXC</span><span>ORDEM.PORCENTUAL.INC</span><span>OTN</span><span>OTNLUCRO</span><span>OTNVALOR</span><span>OU</span><span>PADRONIZAR</span><span>PAR</span><span>PARACOL</span><span>PARALIN</span><span>PARÂMETRO</span><span>PEARSON</span><span>PEGAR</span><span>PERCENTIL</span><span>PERCENTIL.EXC</span><span>PERCENTIL.INC</span><span>PERMUT</span><span>PERMUTAS</span><span>PGTO</span><span>PGTOCAPACUM</span><span>PGTOJURACUM</span><span>PHI</span><span>PI</span><span>PIVOTARPOR</span><span>PLAN</span><span>PLANS</span><span>POISSON</span><span>PORCENTAGEMDE</span><span>POTÊNCIA</span><span>PPGTO</span><span>PREÇO</span><span>PREÇODESC</span><span>PREÇOPRIMINC</span><span>PREÇOÚLTINC</span><span>PREÇOVENC</span><span>PREVISÃO</span><span>PREVISÃO.ETS</span><span>PREVISÃO.ETS.CONFINT</span><span>PREVISÃO.ETS.ESTAT</span><span>PREVISÃO.ETS.SAZONALIDADE</span><span>PREVISÃO.LINEAR</span><span>PRI.MAIÚSCULA</span><span>PROB</span><span>PROC</span><span>PROCH</span><span>PROCURAR</span><span>PROCURARB</span><span>PROCV</span><span>PROCX</span><span>PROJ.LIN</span><span>PROJ.LOG</span><span>PROPRIEDADEMEMBROCUBO</span><span>QUARTIL</span><span>QUARTIL.EXC</span><span>QUARTIL.INC</span><span>QUEBRARCOLS</span><span>QUEBRARLINS</span><span>QUOCIENTE</span><span>RADIANOS</span><span>RAIZ</span><span>RAIZPI</span><span>RECEBER</span><span>REDUCE</span><span>REGEXEXTRAIR</span><span>REGEXSUBSTITUIR</span><span>REGEXTESTE</span><span>REPT</span><span>ROMANO</span><span>RQUAD</span><span>RTD</span><span>SCAN</span><span>SDA</span><span>SE</span><span>SEC</span><span>SECH</span><span>SEERRO</span><span>SEGUNDO</span><span>SEN</span><span>SENÃODISP</span><span>SENH</span><span>SEQUÊNCIA</span><span>SERVIÇOWEB</span><span>SES</span><span>SINAL</span><span>SOMA</span><span>SOMAQUAD</span><span>SOMARPRODUTO</span><span>SOMASE</span><span>SOMASEQÜÊNCIA</span><span>SOMASES</span><span>SOMAX2DY2</span><span>SOMAX2SY2</span><span>SOMAXMY2</span><span>SUBSTITUIR</span><span>SUBTOTAL</span><span>T</span><span>TAN</span><span>TANH</span><span>TAXA</span><span>TAXAJURO</span><span>TAXAJUROS</span><span>TEMPO</span><span>TENDÊNCIA</span><span>TESTE.F</span><span>TESTE.QUI</span><span>TESTE.QUIQUA</span><span>TESTE.T</span><span>TESTE.Z</span><span>TESTEF</span><span>TESTET</span><span>TESTEZ</span><span>TETO</span><span>TETO.MAT</span><span>TETO.PRECISO</span><span>TEXTO</span><span>TEXTOANTES</span><span>TEXTODEPOIS</span><span>TIPO</span><span>TIPO.ERRO</span><span>TIR</span><span>TIRAR</span><span>TRADUZIR</span><span>TRANSPOR</span><span>TRUNCAR</span><span>ÚNICO</span><span>UNICODE</span><span>UNIRTEXTO</span><span>VALOR</span><span>VALOR.TEMPO</span><span>VALORCUBO</span><span>VALORDOCAMPO</span><span>VALORNUMÉRICO</span><span>VALORPARATEXTO</span><span>VAR</span><span>VAR.A</span><span>VAR.P</span><span>VARA</span><span>VARP</span><span>VARPA</span><span>VERDADEIRO</span><span>VF</span><span>VFPLANO</span><span>VP</span><span>VPL</span><span>WEIBULL</span><span>XOR</span><span>XTIR</span><span>XVPL</span></div>
+</div></section>
+
+<section><div class="w">
+  <h2>O que tem no manual</h2>
+  <div class="g">
+    <div class="c"><h3>Fundamentos</h3>Anatomia da fórmula, operadores, referências com cifrão, nomes, tabelas, erros, matrizes e datas.</div>
+    <div class="c"><h3>Funções essenciais</h3>Somas, contagens, lógica, buscas, texto, datas e finanças, com uma ficha completa para cada função.</div>
+    <div class="c"><h3>Todas as demais</h3>Estatística, engenharia, finanças avançadas, banco de dados, cubo e as funções de compatibilidade.</div>
+    <div class="c"><h3>Receitas prontas</h3>Separar nomes, buscar para a esquerda, contar sem repetir, calcular idade, prazos e muito mais.</div>
+    <div class="c"><h3>Que função usar?</h3>Comece pelo que você quer fazer e descubra a função.</div>
+    <div class="c"><h3>Atalhos e índice</h3>Os atalhos de teclado e o índice de A a Z com o número da página.</div>
+  </div>
+</div></section>
+
+<section id="comprar" style="background:#e2efe6"><div class="w">
+  <h2>Escolha o seu formato</h2>
+  <div class="preco">
+    <div class="c"><h3>E-book colorido</h3><div class="v">R$ 39,90</div><p>PDF com índice clicável, para o computador, o tablet ou o celular.</p><a class="bt a" href="https://pay.hotmart.com/S109343337J">Comprar e-book</a></div>
+    <div class="c"><h3>Livro impresso</h3><div class="v">R$ 84,90</div><p>Formato 16 x 23 cm, miolo em preto e branco, para deixar ao lado do computador. Frete calculado na loja.</p><a class="bt b" href="https://clubedeautores.com.br/livro/o-manual-definitivo-de-excel">Comprar impresso</a></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Serve para quem está começando?</summary><p>Sim. A primeira parte explica o que é uma fórmula, como copiar sem errar e o que cada erro quer dizer.</p></details>
+  <details><summary>Funciona no meu Excel?</summary><p>A maior parte das funções existe há várias versões. As mais novas, como PROCX e FILTRO, exigem Excel 2021 ou Microsoft 365, e o livro marca a versão em cada ficha. Nelas a tela é ilustrativa.</p></details>
+  <details><summary>Meu Excel está em inglês. Serve?</summary><p>O livro usa os nomes em português e o ponto e vírgula. No Excel em inglês os nomes mudam, então ele é indicado para a versão em português.</p></details>
+  <details><summary>Ensina VBA ou macros?</summary><p>Não. O foco são as fórmulas e funções.</p></details>
+  <details><summary>Como recebo o e-book?</summary><p>Logo após a confirmação do pagamento, pela plataforma de venda. Você tem 7 dias de garantia.</p></details>
+</div></section>
+
+<footer>
+  <p><a class="mais" href="https://odiconan.github.io/ebooks/">Mais produtos desse criador</a></p>
+  <p><a href="https://affiliate.hotmart.com/affiliate-recruiting/view/2666O109343358">Ser Afiliado</a></p>
+  <p>&copy; 2026 Odilon dos Reis Silva.<br>Microsoft e Excel são marcas do grupo Microsoft. Obra independente, sem vínculo, patrocínio ou endosso da Microsoft.</p>
+</footer>
+<div class="fixo"><a class="bt a" href="#comprar">Quero o manual</a></div>
+<script>
+(function(){var b=document.getElementById('busca'),o=document.getElementById('achou'),s=[].slice.call(document.querySelectorAll('#funcoes span'));
+function n(t){return t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/^=/,'').trim()}
+b.addEventListener('input',function(){var q=n(b.value),c=0;s.forEach(function(e){var v=!q||n(e.textContent).indexOf(q)===0;e.hidden=!v;if(v)c++});
+o.textContent=!q?'':c?c+(c>1?' funções no livro':' função no livro'):'Nenhuma função começa com esse nome.'})})();
+</script>
+</body>
+</html>
