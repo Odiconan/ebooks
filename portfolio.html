@@ -41,6 +41,17 @@
       linear-gradient(180deg,#100d09 0%, var(--bg) 340px);}
   .wrap{position:relative; z-index:1; max-width:1180px; margin:0 auto; padding:0 18px 72px}
 
+  /* ---------- resumo ---------- */
+  .summary{margin:26px 0 6px; border:1px solid var(--line); border-radius:var(--radius); background:linear-gradient(180deg,var(--panel2),var(--panel)); padding:20px 18px; overflow-x:auto}
+  .summary h2{margin:0 0 8px; font-family:"Marcellus",serif; font-weight:400; font-size:1.35rem; color:var(--gold-3)}
+  .summary p{margin:0 0 14px; color:var(--muted)}
+  .summary table{width:100%; border-collapse:collapse; min-width:520px}
+  .summary th,.summary td{padding:8px 10px; border-bottom:1px solid var(--line-soft); text-align:left}
+  .summary th{color:var(--gold-2); font-size:.82rem; letter-spacing:.08em; text-transform:uppercase}
+  .summary td:nth-child(2),.summary td:nth-child(3),.summary th:nth-child(2),.summary th:nth-child(3){text-align:right}
+  .summary .total td{font-weight:600; color:var(--gold-3); border-bottom:0}
+  .summary .note{margin:12px 0 0; font-size:.9rem}
+
   /* ---------- topo / idioma ---------- */
   .topbar{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:18px 0 0}
   .brandline{display:flex; align-items:center; gap:10px; color:var(--muted); font-size:.82rem; letter-spacing:.22em; text-transform:uppercase}
@@ -210,10 +221,39 @@
     <div class="rule" aria-hidden="true"><span>◆</span></div>
   </header>
 
+  <section class="summary" aria-label="Resumo de produtos e vendas">
+    <h2>Resumo de produtos e vendas — 02/01/2027</h2>
+    <p><strong>Total de produtos publicados em todos os sites: aproximadamente 2.081 produtos</strong> (soma dos itens listados abaixo; Redbubble estimado). <strong>Saldo total de vendas: US$ 0,35</strong>. Vendas novas: US$ 0.</p>
+    <table>
+      <thead><tr><th>Site</th><th>Produtos publicados</th><th>Saldo de vendas</th></tr></thead>
+      <tbody>
+        <tr><td>Redbubble</td><td>31 artes × aprox. 56 produtos por arte = aprox. 1.736</td><td>US$ 0,00</td></tr>
+        <tr><td>TeePublic</td><td>20</td><td>US$ 0,00</td></tr>
+        <tr><td>Threadless</td><td>75</td><td>US$ 0,00</td></tr>
+        <tr><td>Zazzle</td><td>225</td><td>US$ 0,00</td></tr>
+        <tr><td>Spreadshirt</td><td>10 designs no Marketplace (em revisão)</td><td>US$ 0,00</td></tr>
+        <tr><td>Dreamstime</td><td>11</td><td>US$ 0,35</td></tr>
+        <tr><td>Gumroad</td><td>2</td><td>US$ 0,00</td></tr>
+        <tr><td>Payhip</td><td>2</td><td>US$ 0,00</td></tr>
+        <tr><td>Adobe Stock</td><td>0</td><td>US$ 0,00</td></tr>
+        <tr><td>Vecteezy</td><td>0</td><td>US$ 0,00</td></tr>
+        <tr><td>123RF</td><td>0</td><td>US$ 0,00</td></tr>
+        <tr><td>Freepik / Magnific</td><td>0</td><td>US$ 0,00</td></tr>
+        <tr><td>Pond5</td><td>0</td><td>US$ 0,00</td></tr>
+        <tr><td>AudioJungle / Envato</td><td>0</td><td>US$ 0,00</td></tr>
+        <tr><td>Fab</td><td>0</td><td>US$ 0,00</td></tr>
+        <tr><td>CGTrader</td><td>0</td><td>US$ 0,00</td></tr>
+        <tr><td>Sketchfab</td><td>0</td><td>US$ 0,00</td></tr>
+        <tr class="total"><td>Total</td><td>aprox. 2.081 produtos</td><td>US$ 0,35</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Atualizado em 02/01/2027. Cálculo: 1.736 + 20 + 75 + 225 + 10 + 11 + 2 + 2 = 2.081 (total aproximado devido à estimativa do Redbubble; Spreadshirt contado por designs no Marketplace, sem somar os produtos automáticos de cada design).</p>
+  </section>
+
   <div class="stats" id="stats" aria-label="Resumo"></div>
 
-  <section class="resumo-vendas" style="margin:24px 0;padding:20px;border:1px solid rgba(201,162,75,.35);border-radius:18px;background:rgba(255,255,255,.03);overflow-x:auto"><h2 style="margin-top:0">Resumo de produtos e vendas — 02/01/2027</h2><p><strong>Total de produtos publicados em todos os sites: aproximadamente 2.075 produtos</strong> (soma dos itens listados abaixo; Redbubble estimado). <strong>Saldo total de vendas: US$ 0,35</strong>. Vendas novas: US$ 0.</p><table style="width:100%;border-collapse:collapse;min-width:520px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid rgba(201,162,75,.35)">Site</th><th style="text-align:left;padding:8px;border-bottom:1px solid rgba(201,162,75,.35)">Produtos publicados</th><th style="text-align:left;padding:8px;border-bottom:1px solid rgba(201,162,75,.35)">Saldo de vendas</th></tr></thead><tbody><tr><td style="padding:8px">Redbubble</td><td style="padding:8px">31 artes × aprox. 56 produtos por arte = aprox. 1.736</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">TeePublic</td><td style="padding:8px">20</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">Threadless</td><td style="padding:8px">75</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">Zazzle</td><td style="padding:8px">219</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">Spreadshirt</td><td style="padding:8px">10</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">Dreamstime</td><td style="padding:8px">11</td><td style="padding:8px">US$ 0,35</td></tr><tr><td style="padding:8px">Gumroad</td><td style="padding:8px">2</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">Payhip</td><td style="padding:8px">2</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">Adobe Stock</td><td style="padding:8px">0</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">Vecteezy</td><td style="padding:8px">0</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">Pond5</td><td style="padding:8px">0</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">Fab</td><td style="padding:8px">0</td><td style="padding:8px">US$ 0,00</td></tr><tr><td style="padding:8px">CGTrader</td><td style="padding:8px">0</td><td style="padding:8px">US$ 0,00</td></tr></tbody><tfoot><tr><th style="text-align:left;padding:8px;border-top:1px solid rgba(201,162,75,.35)">Total</th><th style="text-align:left;padding:8px;border-top:1px solid rgba(201,162,75,.35)">aprox. 2.075 produtos</th><th style="text-align:left;padding:8px;border-top:1px solid rgba(201,162,75,.35)">US$ 0,35</th></tr></tfoot></table><p>Atualizado em 02/01/2027. Cálculo: 1.736 + 20 + 75 + 219 + 10 + 11 + 2 + 2 + 0 + 0 + 0 + 0 + 0 = 2.075 (total aproximado devido à estimativa do Redbubble).</p></section> <div class="toolbar">
-    <div class="toolbar"><div class="search" id="searchbox">
+  <div class="toolbar">
+    <div class="search" id="searchbox">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
       <input type="search" id="q" autocomplete="off" enterkeyhint="search"
              placeholder="Buscar loja, produto, fonte, curso…" aria-label="Buscar">
@@ -266,30 +306,33 @@ var ITEMS = [
   {cat:"print", name:"Redbubble", status:"ativo", url:"https://www.redbubble.com/people/VistaAho/shop",
    pt:"Loja VistaAho com artes aplicadas em camisetas, adesivos, pôsteres e dezenas de outros produtos.",
    en:"VistaAho shop with artwork on t-shirts, stickers, posters and dozens of other products.",
-   metaPt:"31 artes públicas · aprox. 56 produtos por arte · aprox. 1.736 produtos · saldo US$ 0,00", metaEn:"31 public artworks · 50+ products per artwork"},
+   metaPt:"31 artes públicas · 50+ produtos por arte", metaEn:"31 public artworks · 50+ products per artwork"},
   {cat:"print", name:"TeePublic", status:"ativo", url:"https://www.teepublic.com/user/vistaaho",
    pt:"Camisetas e produtos com as artes VistaAho na TeePublic.",
-   en:"T-shirts and merch featuring VistaAho artwork on TeePublic."},
+   en:"T-shirts and merch featuring VistaAho artwork on TeePublic.",
+   metaPt:"20 artes publicadas", metaEn:"20 published artworks"},
   {cat:"print", name:"Threadless", status:"ativo", url:"https://vistaaho.threadless.com/",
    pt:"Loja própria na Threadless, com linha premium e artes novas entrando.",
    en:"Own Threadless shop, with a premium line and new artwork coming in.",
-   metaPt:"55 artes premium + 20 novas", metaEn:"55 premium artworks + 20 new"},
+   metaPt:"75 artes publicadas (55 premium + 20 novas)", metaEn:"75 published artworks (55 premium + 20 new)"},
   {cat:"print", name:"Spreadshirt", status:"ativo", url:"https://vistaaho.myspreadshop.com/",
    pt:"Loja VistaAho na Spreadshirt: camisetas e produtos personalizados.",
-   en:"VistaAho shop on Spreadshirt: t-shirts and custom products."},
+   en:"VistaAho shop on Spreadshirt: t-shirts and custom products.",
+   metaPt:"10 designs no Marketplace, em revisão", metaEn:"10 Marketplace designs, under review"},
   {cat:"print", name:"Zazzle", status:"ativo", url:"https://www.zazzle.com/store/odilonreisarte",
    pt:"Loja Odilon Reis Arte na Zazzle, com catálogo amplo de produtos.",
    en:"Odilon Reis Arte store on Zazzle, with a wide product catalog.",
-   metaPt:"219 produtos · saldo US$ 0,00", metaEn:"165+ products"},
+   metaPt:"225 produtos (75 artes × 3)", metaEn:"225 products (75 artworks × 3)"},
 
   /* ---- Produtos digitais ---- */
   {cat:"digital", name:"Gumroad", status:"ativo", url:"https://odilonreis.gumroad.com",
    pt:"Loja de produtos digitais: pacote de fontes e pacote de ícones.",
    en:"Digital products store: font bundle and icon pack.",
-   metaPt:"50 fontes · US$ 99 — 100 ícones · US$ 19", metaEn:"50 fonts · US$99 — 100 icons · US$19"},
+   metaPt:"2 produtos publicados · 50 fontes US$ 99 · 100 ícones US$ 19", metaEn:"2 published products · 50 fonts US$99 · 100 icons US$19"},
   {cat:"digital", name:"Payhip", status:"ativo", url:"https://payhip.com/OdilonReis",
    pt:"Loja VistaAho na Payhip, com os mesmos produtos digitais.",
-   en:"VistaAho store on Payhip, with the same digital products."},
+   en:"VistaAho store on Payhip, with the same digital products.",
+   metaPt:"2 produtos publicados · 50 fontes US$ 99 · 100 ícones US$ 19", metaEn:"2 published products · 50 fonts US$99 · 100 icons US$19"},
   {cat:"digital", name:"PromptBase", status:"pendente",
    pt:"Prompts de imagem prontos para venda; envio manual, um a um.",
    en:"Ready-to-sell image prompts; submitted manually, one by one.",
@@ -301,63 +344,76 @@ var ITEMS = [
    en:"VistaAho foundry application under review at the world's largest font store.",
    metaPt:"50 famílias prontas · OTF + TTF", metaEn:"50 families ready · OTF + TTF"},
   {cat:"fontes", name:"Creative Market", status:"pendente",
-   pt:"Loja de fontes e recursos de design aguardando aprovação.",
-   en:"Font and design-resources shop awaiting approval."},
+   pt:"Loja de fontes e recursos de design aguardando aprovação, com a fonte Vetor Norte no cadastro.",
+   en:"Font and design-resources shop awaiting approval, with the Vetor Norte font in the application.",
+   metaPt:"Candidatura enviada", metaEn:"Application submitted"},
   {cat:"fontes", name:"Fontspring", status:"pendente",
    pt:"Distribuição de fontes com licenciamento simples, em análise.",
-   en:"Font distribution with simple licensing, under review."},
+   en:"Font distribution with simple licensing, under review.",
+   metaPt:"Candidatura enviada", metaEn:"Application submitted"},
   {cat:"fontes", name:"Font Bros", status:"pendente",
    pt:"Fundição independente aguardando retorno da curadoria.",
-   en:"Independent foundry awaiting curation feedback."},
+   en:"Independent foundry awaiting curation feedback.",
+   metaPt:"Consulta enviada", metaEn:"Inquiry sent"},
   {cat:"fontes", name:"YouWorkForThem", status:"pendente",
    pt:"Portfólio da fundição já enviado; aguardando avaliação.",
    en:"Foundry portfolio already submitted; awaiting review.",
    metaPt:"Portfólio enviado", metaEn:"Portfolio submitted"},
   {cat:"fontes", name:"Fontstand", status:"pendente",
-   pt:"Aluguel e venda de fontes para designers, candidatura em análise.",
-   en:"Font rental and sales for designers, application under review."},
+   pt:"Aluguel e venda de fontes para designers; a plataforma está virando cooperativa e pediu o formulário de associação.",
+   en:"Font rental and sales for designers; the platform is becoming a cooperative and asked for the membership form.",
+   metaPt:"Formulário de cooperativa solicitado", metaEn:"Cooperative form requested"},
   {cat:"fontes", name:"Creative Fabrica", status:"recusado",
    pt:"Candidatura de designer não aprovada nesta plataforma.",
    en:"Designer application not approved on this platform."},
   {cat:"fontes", name:"UI8", status:"recusado",
-   pt:"Candidatura não aprovada nesta plataforma de recursos de design.",
-   en:"Application not approved on this design-resources platform."},
+   pt:"Candidatura de autor não aprovada em 02/01/2027; nova tentativa é permitida após ajustar a apresentação.",
+   en:"Author application declined on Jan 2, 2027; reapplication is allowed after improving the presentation.",
+   metaPt:"Recusado em 02/01/2027", metaEn:"Declined Jan 2, 2027"},
 
   /* ---- Stock ---- */
   {cat:"stock", name:"Adobe Stock", status:"cadastro",
    pt:"Cadastro de contribuidor para licenciar as ilustrações, com rótulo de IA.",
    en:"Contributor registration to license the illustrations, with AI label.",
-   metaPt:"75 artes prontas · rótulo IA", metaEn:"75 artworks ready · AI-labeled"},
+   metaPt:"Painel aberto · 0 arquivos publicados · 75 artes prontas", metaEn:"Panel open · 0 published files · 75 artworks ready"},
   {cat:"stock", name:"Vecteezy", status:"cadastro",
-   pt:"Candidatura de contribuidor em andamento.",
-   en:"Contributor application in progress."},
-  {cat:"stock", name:"Dreamstime", status:"cadastro",
-   pt:"Cadastro de contribuidor em andamento.",
-   en:"Contributor registration in progress."},
-  {cat:"stock", name:"123RF", status:"cadastro",
-   pt:"Cadastro de contribuidor em andamento.",
-   en:"Contributor registration in progress."},
-  {cat:"stock", name:"Freepik / Magnific", status:"cadastro",
-   pt:"Cadastro de contribuidor em andamento.",
-   en:"Contributor registration in progress."},
+   pt:"Conta de contribuidor criada, aguardando o primeiro upload.",
+   en:"Contributor account created, awaiting the first upload.",
+   metaPt:"0 arquivos publicados", metaEn:"0 published files"},
+  {cat:"stock", name:"Dreamstime", status:"ativo",
+   pt:"Contribuidor ativo, com arquivos online e saldo de vendas.",
+   en:"Active contributor, with files online and a sales balance.",
+   metaPt:"11 arquivos online · saldo US$ 0,35", metaEn:"11 files online · US$0.35 balance"},
+  {cat:"stock", name:"123RF", status:"pendente",
+   pt:"Conta de contribuidor VistaAho criada; verificação de identidade em revisão manual pelo suporte.",
+   en:"VistaAho contributor account created; identity verification under manual support review.",
+   metaPt:"0 arquivos publicados", metaEn:"0 published files"},
+  {cat:"stock", name:"Freepik / Magnific", status:"pendente",
+   pt:"Painel de contribuidor aberto (autor vistaaho); aprovação depende do lote inicial de avaliação. O Iconfinder hoje redireciona para a Magnific, sem cadastro separado.",
+   en:"Contributor panel open (author vistaaho); approval depends on the initial evaluation batch. Iconfinder now redirects to Magnific, with no separate registration.",
+   metaPt:"Lote de 150–200 arquivos para avaliação", metaEn:"150–200 file evaluation batch"},
 
   /* ---- Outros ---- */
-  {cat:"outros", name:"Pond5", status:"cadastro",
-   pt:"Marketplace de mídia: conta criada, cadastro em andamento.",
-   en:"Media marketplace: account created, registration in progress."},
-  {cat:"outros", name:"AudioJungle / Envato", status:"cadastro",
-   pt:"Cadastro de autor no Envato Market em andamento.",
-   en:"Envato Market author registration in progress."},
-  {cat:"outros", name:"Iconfinder", status:"cadastro",
-   pt:"Pacote de ícones originais em SVG para licenciamento.",
-   en:"Original SVG icon pack for licensing.",
-   metaPt:"100 ícones SVG", metaEn:"100 SVG icons"},
-  {cat:"outros", name:"CGTrader", status:"cadastro",
-   pt:"Marketplace de modelos 3D: cadastro em andamento.",
-   en:"3D model marketplace: registration in progress."},
+  {cat:"outros", name:"Pond5", status:"pendente",
+   pt:"Marketplace de mídia: documento recebido, verificação de identidade pendente e upload já liberado.",
+   en:"Media marketplace: ID received, identity verification pending and uploads already enabled.",
+   metaPt:"0 arquivos publicados", metaEn:"0 published files"},
+  {cat:"outros", name:"AudioJungle / Envato", status:"ativo",
+   pt:"Autor ativo no Envato Market como VistaAho, ainda sem uploads.",
+   en:"Active Envato Market author as VistaAho, with no uploads yet.",
+   metaPt:"0 arquivos publicados", metaEn:"0 published files"},
+  {cat:"outros", name:"Fab (Epic)", status:"pendente",
+   pt:"Perfil VistaAho criado; verificação de trader, impostos e Hyperwallet ainda pendentes.",
+   en:"VistaAho profile created; trader verification, taxes and Hyperwallet still pending.",
+   metaPt:"0 produtos publicados", metaEn:"0 published products"},
+  {cat:"outros", name:"CGTrader", status:"pendente",
+   pt:"Marketplace de modelos 3D: conta VistaAho criada; acordo de pagamento depende do formulário Hyperwallet com documento.",
+   en:"3D model marketplace: VistaAho account created; payment agreement depends on the Hyperwallet form with ID.",
+   metaPt:"0 modelos publicados", metaEn:"0 published models"},
   {cat:"outros", name:"Sketchfab", status:"cadastro",
-   pt:"Loja de modelos 3D: cadastro em andamento.",
-   en:"3D model store: registration in progress."},
+   pt:"Conta VistaAho criada, ainda sem uploads de modelos 3D.",
+   en:"VistaAho account created, with no 3D model uploads yet.",
+   metaPt:"0 modelos publicados", metaEn:"0 published models"},
 
   /* ---- Cursos & livros ---- */
   {cat:"cursos", name:"MUSE IA: Crie e Venda Seu Curso", status:"ativo",
